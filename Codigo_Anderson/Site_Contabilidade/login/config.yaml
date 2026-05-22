@@ -1,0 +1,18 @@
+credentials:
+  usernames:
+    anderson:
+      email: anderson@gmail.com
+      failed_login_attempts: 0
+      logged_in: false  # typo: should be "logged_in"
+      name: Anderson Vidal
+      password: and123
+    marcela:
+      email: marcela@gmail.com
+      failed_login_attempts: 0
+      logged_in: false  # typo: should be "logged_in" 
+      name: Marcela Amorim
+      password: mar123
+cookie:
+  expiry_days: 1
+  key: some_signature_key  # typo: should be "signature"
+  name: some_signature_name  # typo: should be "signature"

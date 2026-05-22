@@ -1,0 +1,392 @@
+/*
+    CORES
+    - Azul Escuro: #0b2d45
+    - Azul Claro/Cinzento: #f6f7e6
+    - Azul Meio-escuro: #0f3b5f
+    - Azul Escuro do Hero (transparente): rgba(11, 45, 69, 0.7)
+    - Bege/Creme do Hero (transparente): rgba(246, 247, 230, 0.8)
+    - Bege/Creme: #f8f9e8
+*/
+
+/* Reset e Estilos Gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #f8f9e8;
+    color: #333;
+}
+
+img {
+    max-width: 100%;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Header */
+header {
+    background: #f6f7e6;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+header .logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+header .logo img {
+    height: 50px;
+}
+
+header .logo h1 {
+    font-size: 1.5rem;
+    color: #0b2d45;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav a {
+    font-weight: bold;
+    color: #333;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #0b2d45;
+}
+
+/* Seção Hero */
+.hero {
+    background: url('background_contabilidade.jpg') center/cover no-repeat;
+    height: 70vh;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.hero-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0;
+}
+
+.hero-box {
+    padding: 15px 30px;
+    border-radius: 5px;
+    white-space: nowrap;
+    /* Impede a quebra de linha do texto para que a largura se ajuste ao conteúdo */
+}
+
+.hero-box-dark {
+    background: rgba(16, 57, 87, 0.7);
+    transform: translateX(-15px);
+    /* Move o retângulo para a esquerda */
+}
+
+.hero-box-light {
+    background: rgba(246, 247, 230, 0.8);
+    color: #0b2d45;
+    margin-top: 0px;
+    /* Reduz o espaçamento entre as caixas para que pareçam grudadas */
+    transform: translateX(200px);
+    /* Move o retângulo para a direita */
+}
+
+.hero-title {
+    font-size: 2.5rem;
+    margin: 0;
+}
+
+.hero-subtitle {
+    font-size: 2.2rem;
+    font-weight: 400;
+    margin: 0;
+}
+
+/* Seção Intro (Sobre) */
+.intro {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.intro-content {
+    background-color: #f6f7e6;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    max-width: 900px;
+    margin: auto;
+}
+
+.intro h2 {
+    font-size: 2.5rem;
+    color: #0b2d45;
+    margin-bottom: 10px;
+}
+
+.intro p {
+    margin-bottom: 25px;
+    font-size: 1.1rem;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.btn-group {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    background: #0b2d45;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #004488;
+}
+
+/* Seção de Serviços */
+.services {
+    background: #0b2d45;
+    color: white;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.services h2 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.services p {
+    margin-bottom: 40px;
+    font-size: 1.1rem;
+}
+
+.services .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.services .card {
+    background: white;
+    color: #0b2d45;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    font-weight: bold;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.services .card img {
+    height: 50px;
+    filter: invert(16%) sepia(26%) saturate(1915%) hue-rotate(177deg) brightness(96%) contrast(90%);
+}
+
+/* Seção de Contabilidade Virtual */
+.virtual {
+    background: url('background_contabilidade.jpg') center/cover no-repeat;
+    padding: 80px 20px;
+    text-align: center;
+    color: white;
+}
+
+.virtual-content {
+    background: rgba(11, 45, 69, 0.8);
+    padding: 40px;
+    border-radius: 10px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.virtual h2 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.virtual p {
+    margin-bottom: 30px;
+}
+
+.btn-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    max-width: 900px;
+    margin: auto;
+}
+
+.btn-virtual {
+    display: block;
+    background: #0f3b5f;
+    color: white;
+    padding: 15px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.btn-virtual:hover {
+    background: #004488;
+}
+
+/* Seção de Contato */
+.contact {
+    background: #0b2d45;
+    color: white;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.contact h2 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.contact p {
+    margin-bottom: 30px;
+}
+
+.contact form {
+    background: #0f3b5f;
+    padding: 30px;
+    border-radius: 10px;
+    max-width: 800px;
+    margin: auto;
+    display: grid;
+    gap: 15px;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.contact input,
+.contact textarea {
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    width: 100%;
+}
+
+.contact textarea {
+    resize: vertical;
+}
+
+.contact button {
+    background: white;
+    color: #0b2d45;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.contact button:hover {
+    background: #ddd;
+}
+
+/* Rodapé */
+footer {
+    background: #0b2d45;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.footer-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+}
+
+footer img {
+    height: 40px;
+    filter: invert(100%);
+    margin-bottom: 10px;
+}
+
+footer h2,
+footer h3 {
+    margin: 0;
+    line-height: 1;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-box {
+        transform: none;
+        /* Remove a translação em telas menores */
+    }
+
+    .hero-box-dark,
+    .hero-box-light {
+        padding: 10px 20px;
+    }
+
+    .hero-title {
+        font-size: 2rem;
+    }
+
+    .hero-subtitle {
+        font-size: 1.2rem;
+    }
+}
